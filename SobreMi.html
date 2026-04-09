@@ -2,24 +2,25 @@
 <html>
 <head>
 <title> Sobre mi (yaii) </title>
+<link rel="stylesheet" href="color.css">
 </head>
 <body>
-    <label><h1>Bienvenido a mi perfil</h1></label>
+    <label><h1 id="h1">Bienvenido a mi perfil</h1></label>
     <br>
     <img src="trapito.png" title="Icono">
 <p>
-<header><h2>Formulario de contacto</h2></header>
-<form action="/enviar" method="POST"> <br>    
-<input type="text" name="Nombre" required /> <br>
-<input type="eMail" name="eMail" required /> <br>
-<input type="text" name="Numero" required /> <br>
-<input type="text" name="Asunto" required /> <br>
-<textarea type="text" name="¿Mensaje?"></textarea><br> 
-<button type="submit">enviar</button> <br>
+<header><h2 id="h2">Formulario de contacto</h2></header>
+<form action="/enviar" method="POST">     
+    <br><input type="text" name="Nombre" required /><label>(Nombre)</label> </br>
+    <br><input type="eMail" name="eMail" required /><label>(eMail)</label> </br>
+    <br><input type="text" name="Numero" required /><label>(Numero Celular)</label> </br>
+    <br><input type="text" name="Asunto" required /><label>(Asunto)</label> </br>
+    <br><textarea type="text" name="¿Mensaje?"></textarea><label>(Mensaje)</label></br> 
+    <br><button type="submit">enviar</button> </br>
 </form>
 </p>
 <p>
-<ol>
+<ol id="ol">
 <li>Dibujar</li>
 <li> Vacio </li>
 <li> Vacio </li>
@@ -45,5 +46,4 @@
 </footer>
 </body>
 </html>
-
-<!---->marging, place holdon
+<!--  marging, place holdon --> 
