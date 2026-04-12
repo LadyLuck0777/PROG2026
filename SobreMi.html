@@ -7,10 +7,10 @@
 <body>
     <label><h1 id="h1">Bienvenido a mi perfil</h1></label>
     <br>
-    <img src="trapito.png" title="Icono">
+    <img src="trapito.png" title="Icono" id="trapito">
 <p>
 <header><h2 id="h2">Formulario de contacto</h2></header>
-<form action="/enviar" method="POST">     
+<form action="/enviar" method="POST" id="text">     
     <br><input type="text" name="Nombre" required /><label>(Nombre)</label> </br>
     <br><input type="eMail" name="eMail" required /><label>(eMail)</label> </br>
     <br><input type="text" name="Numero" required /><label>(Numero Celular)</label> </br>
@@ -27,7 +27,8 @@
 <li> Vacio </li>
 </ol>
 </p>
-<table>
+<table id="table">
+    <tbody>
     <thead>
         <tr>
         <th>Horarios</th>
@@ -42,7 +43,11 @@
     </tbody>
 </table>
 <footer> 
-
+    <label for="Mis redes sociales"></label>
+<p><a href="https://www.youtube.com/" id="a1">Youtube</a>
+<a href="https://www.instagram.com/"id="a2">Instagram</a>
+<a href="https://www.facebook.com" id="a3">Facebook</a>
+</p>
 </footer>
 </body>
 </html>

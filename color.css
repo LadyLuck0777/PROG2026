@@ -1,10 +1,21 @@
 .sobreMi {}
     
 body { 
+    padding: 50px;
+    padding-left: 35%;
     #h1 {color: #D9CE71;}
     #h2 {color: #E3DB8A;}
-    background-color: #1F253D; 
-font-size: 28px;
-#ol {color: #5671C4;}
-
+   
+font-size: 30px;
+#ol {color: #D9CA4C;}
+#trapito {padding-left: 150px;}
+#text {color:#D7CA56;}
+#table {color:#D9CA4C}
+background-image: url(fondo.jpg);
+background-repeat: no-repeat;
+background-position-x: center;
+background-size: cover;
+#a1{color: #83D8FC;}
+#a2{color: #83D8FC}
+#a3{color: #83D8FC}
 }  
